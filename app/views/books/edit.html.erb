@@ -1,0 +1,46 @@
+<body>
+
+<p id="notice">
+ <%= flash[:notice] %>
+</p>
+
+<h1>Editing Book</h1>
+
+<% if @book.errors.any? %>
+ <div class="error_message">
+  <h2><%= pluralize(@book.errors.count,"error") %> prohibited this book from being saved:</h2>
+  <ul>
+   <% @book.errors.full_messages.each do |message| %>
+    <li><%= message %></li>
+    <% end %>
+  </ul>
+ <% end %>
+  </div>
+
+
+<%= form_with model:@book do |f| %>
+
+  <div class="field">
+   <label for="title">Title</label>
+   <div class="text"><%=f.text_field :title %> </div>
+  </div> 
+
+  <div class="field">
+  <label for="title">Body</label>
+  <div class="text"><%=f.text_area :body %></div>
+  </div>
+
+  <div class="action">
+  
+   <%= f.submit "Update Book", class: "my-button" %>
+  </div> 
+
+<% end %>
+
+<div>
+ <a href="<%=book_path(@book.id) %>">Show</a>
+ |
+ <a href="<%=books_path %>">Back</a>
+</div>
+
+</body>

@@ -1,0 +1,113 @@
+/*
+ * This is a manifest file that'll be compiled into application.css.
+ *
+ * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
+ * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
+ * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
+ * depending on specificity.
+ *
+ * Consider organizing styles into separate files for maintainability.
+ */
+
+ *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+ }
+
+ body{
+  font-family: verdana,Arial, Helvetica, sans-serif;
+  margin:33px;
+  font-size: 13px;
+  line-height: 18px;
+ }
+
+ h1{
+  font-size: 26px;
+  margin:17.42px 0px 17.42px 0px;
+ }
+
+ h2{
+  margin: 16.185px 0px 16.185px 0px;
+ }
+
+ p{
+  margin:33px;
+ }
+
+ #notice{
+  color: green;
+ }
+
+ .field{
+  margin-bottom: 10px;
+ }
+
+ .action{
+  margin-bottom: 10px;
+ }
+
+ .my-button{
+  padding-inline: 6px;
+  padding-block: 1px;
+  border-width: 2px;
+ }
+
+ th{
+  padding-bottom: 5px;
+ }
+
+ td{
+  padding-bottom: 7px;
+  padding-left: 5px;
+  padding-right: 5px;
+ }
+
+
+ label{
+  display: block;
+  padding: 1px 2px 1px 2px;
+ }
+
+ .error_message{
+  width: 450px;
+  border: 2px solid red;
+  padding: 7px;
+  padding-bottom: 0px;
+  margin-bottom: 20px;
+  background-color: #f0f0f0;
+  height: 130px;
+ }
+ .error_message h2{
+  background-color: red;
+  color:white;
+  text-align: left;
+  font-weight: bold;
+  padding: 5px 5px 5px 15px;
+  font-size: 12px;
+  margin: -7px;
+  margin-bottom: 0px;
+ }
+
+ li{
+  font-size: 12px;
+  list-style: square;
+  text-align: start;
+ }
+
+ ul{
+  list-style: square;
+  margin: 33px;
+  line-height: 18px;
+  font-size: 12px;
+ }
+
+ .field_with_errors{
+  padding: 2px;
+  background-color: red;
+  display: table;
+ }
+
+.field_with_errors label{
+  background-color: red;
+}

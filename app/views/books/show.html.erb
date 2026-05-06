@@ -1,0 +1,20 @@
+<body>
+<p id="notice">
+ <%= flash[:notice] %>
+</p>
+
+<p><strong>Title:</strong>
+ <%=@book.title %>
+</p>
+
+<p><strong>body</strong>
+ <%=@book.body %>
+</p>
+
+<a href="<%= edit_book_path(@book) %>">Edit</a> |
+<a href="<%= books_path %>">Back</a>
+
+
+</body>
+
+
