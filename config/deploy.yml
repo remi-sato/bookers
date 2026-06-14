@@ -9,7 +9,7 @@ servers:
   web:
     - 192.168.0.1
   # job:
-  #   hosts:
+  #   hosts:,
   #     - 192.168.0.1
   #   cmd: bin/jobs
 
